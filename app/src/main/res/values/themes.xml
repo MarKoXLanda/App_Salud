@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApp" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Tema del splash: fondo verde + icono; al terminar cambia a Theme.MyApp -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/salud_verde</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_cruz</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyApp</item>
+    </style>
+</resources>
